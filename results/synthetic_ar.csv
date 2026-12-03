@@ -1,0 +1,19 @@
+process,kind,model,mse,excess_pct,off_support,params,note
+AR(1),population,W* (Wiener-Hopf),5.02943213,0.0,0.0,32256,
+AR(1),population,"HTF, true psi",5.02943213,0.0,0.0,431,max abs(W - W*) = 5.0e-15
+AR(1),population,"Hankel-only, optimal psi",5.10962186,1.5944,0.5948,431,
+AR(1),test,W* (Wiener-Hopf),4.81494301,0.0,0.0,32256,
+AR(1),test,"Dense Linear, least squares",4.81034556,-0.0955,0.1586,32256,
+AR(1),test,"Hankel-only, least squares",4.88930689,1.5444,0.8502,431,
+AR(1),test,Dense Linear,4.82481041,0.2049,0.262,32256,
+AR(1),test,HTF,4.80094168,-0.2908,0.1856,431,
+AR(1),test,"Hankel-only, trained",4.87253177,1.196,0.845,431,"validation-selected: Hankel-only [yw, lr=0.001]"
+AR(4),population,W* (Wiener-Hopf),201.96063459,0.0,0.0,32256,
+AR(4),population,"HTF, true psi",201.96063459,0.0,0.0,431,max abs(W - W*) = 3.5e-11
+AR(4),population,"Hankel-only, optimal psi",210.85533198,4.4042,0.469,431,
+AR(4),test,W* (Wiener-Hopf),187.97226901,0.0,0.0,32256,
+AR(4),test,"Dense Linear, least squares",189.15155294,0.6274,0.01,32256,
+AR(4),test,"Hankel-only, least squares",196.9205552,4.7604,0.8453,431,
+AR(4),test,Dense Linear,192.04558547,2.167,0.6166,32256,
+AR(4),test,HTF,189.53762641,0.8328,0.048,431,
+AR(4),test,"Hankel-only, trained",196.03513303,4.2894,0.9608,431,"validation-selected: Hankel-only [rand, lr=0.001]"
